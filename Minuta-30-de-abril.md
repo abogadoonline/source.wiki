@@ -39,5 +39,15 @@ Abogado
 Cliente
 
 
+Compromisos:
 
+BEatriz:
 
+Enviará logo
+Parametrización por area
+
+Felipe:
+
+Terminar el diseño con el formulario del nuevo caso.
+El pago al terminar el caso.
+El kanban de los casos.
